@@ -20,4 +20,4 @@ In the current electronically mediated social environment, there are many impedi
     - Trust ratings and discussion calming practices make it easier to trust that opponents will maintain some degree of civility
 
 ## Acknowledgments
-Candid is a project by GovThePPL a non-profit dedicated to improving our society and government through civic technology.  For more information please visit [GovThePPL.us](GovThePPL.us)
+Candid is a project by GovThePPL a non-profit dedicated to improving our society and government through civic technology.  For more information please visit [GovThePPL.us](https://www.GovThePPL.us)
