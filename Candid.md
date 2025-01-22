@@ -1,5 +1,3 @@
-# Candid
-
 Candid is a chat platform designed to allow in-depth and productive one-on-one conversation on political issues.
 
 ## Intent
