@@ -10,7 +10,7 @@
 * Cloud provider: AWS
 * Comment detoxification: perspectiveapi
 * Group analysis: pol.is
-* 2fa: twilio?
+* idp: cognito?
 
 # Feature Specifications
 
