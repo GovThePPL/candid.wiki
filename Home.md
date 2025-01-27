@@ -2,7 +2,7 @@ Candid is a chat platform designed to allow in-depth and productive one-on-one c
 
 ## Intent
 
-Users are presented with cards written by other users displaying normative statements.  Users can swipe on these cards to indicate agreement, disagreement, or no response.  These responses are used to categorize the user's political positions.  Users have the ability to initiate a discussion on a statement from another user if mutually agreed upon.  When in a discussion, users can propose "agreed upon statements" to build up an argument for their position from a shared understanding of reality.  Users may send "kudos" to other users at mutually agreed-upon end of a discussion, which are used to evaluate user trust.
+Users are presented with cards written by other users displaying normative political statements.  Users can swipe on these cards to indicate agreement, disagreement, or no response.  These responses are used to categorize the user's political positions.  Users have the ability to initiate a discussion on a statement from another user if mutually agreed upon.  When in a discussion, users can propose "agreed upon statements" to build up an argument for their position from a shared understanding of reality.  Users may send "kudos" to other users at mutually agreed-upon end of a discussion, which are used to evaluate user trust.
 
 The intent is to align incentives in discussion toward the end of civil discussion.  "Civil discussion" does not mean "non-contentious" or "disinterested", but rather discussion whose energy is directed towards arguing on the merits of issues.
 
