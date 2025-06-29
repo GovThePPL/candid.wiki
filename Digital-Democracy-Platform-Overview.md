@@ -1,4 +1,3 @@
-# Digital Democracy Platform
 ## Roles:
 #### Administrators
 - Part of the GovThePPL organization
